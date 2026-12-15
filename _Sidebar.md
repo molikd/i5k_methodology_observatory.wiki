@@ -9,6 +9,7 @@
   - [[Run nf-core/genomeassembler|Run-nf-core-genomeassembler]]
   - [[Assess an arthropod genome assembly|Assess-an-arthropod-genome-assembly]]
   - [[Assess completeness with BUSCO|Assess-completeness-with-BUSCO]]
+  - [[Review and edit Hi-C contact maps|Curate-Hi-C-contact-maps]]
 - [[Curation]]
   - [[Package genome files with FAIR BioHeaders|Package-genome-files-with-FAIR-BioHeaders]]
   - [[Deposit and link arthropod genome data|Deposit-and-link-arthropod-genome-data]]

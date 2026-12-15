@@ -9,6 +9,7 @@ Return the planned or observed assembly representation, input evidence, workflow
 - [[Run nf-core/genomeassembler|Run-nf-core-genomeassembler]]
 - [[Assess an arthropod genome assembly|Assess-an-arthropod-genome-assembly]]
 - [[Assess completeness with BUSCO|Assess-completeness-with-BUSCO]]
+- [[Review and edit Hi-C contact maps|Curate-Hi-C-contact-maps]]
 
 ## Choose evidence for the intended use
 

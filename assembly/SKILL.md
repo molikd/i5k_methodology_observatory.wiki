@@ -15,6 +15,7 @@ Read the [topic guide](Assembly.md) for context. Return the planned or observed 
 - [Run nf-core/genomeassembler](run-nf-core-genomeassembler/SKILL.md)
 - [Assess an arthropod genome assembly](assess-arthropod-genome-assembly/SKILL.md)
 - [Assess completeness with BUSCO](assess-completeness-with-busco/SKILL.md)
+- [Review and edit Hi-C contact maps](curate-hic-contact-maps/SKILL.md)
 
 ## Compare candidates before selecting a release
 
