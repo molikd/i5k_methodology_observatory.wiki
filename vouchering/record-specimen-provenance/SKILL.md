@@ -10,4 +10,8 @@ Use the [tutorial](Record-specimen-provenance.md) to build the specimen-to-libra
 
 Return the identifiers and relationships with their evidence and owner. Escalate ambiguous identification, missing provenance, or unclear sharing permissions to the person responsible for the record.
 
-Source: [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172).
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Record specimen provenance (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/vouchering/record-specimen-provenance/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Record-specimen-provenance)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

@@ -18,4 +18,9 @@ Return a draft with evidence links or a review that identifies location, claim, 
 - Compare evidence across the manuscript, supplements, and archive records. Preserve distinctions such as genome-mode completeness and protein-mode annotation completeness.
 - For review, make each concern actionable by identifying the claim, the evidence available, and the missing information or requested correction.
 
-[Halfon et al. (2026)](https://doi.org/10.1093/gbe/evag258) provides the reporting framework and supplementary checklist.
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Write and review a genome report (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/reporting/write-and-review-genome-report/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Write-and-review-a-genome-report)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

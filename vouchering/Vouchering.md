@@ -8,4 +8,7 @@ Return a specimen-to-evidence map and flag unresolved identity, stewardship, or 
 
 - [[Record specimen provenance|Record-specimen-provenance]]
 
-[Tvedte et al. (2026), project lifecycle standards and recommendations.](https://doi.org/10.1093/genetics/iyag172)
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Vouchering*](https://github.com/molikd/i5k_methodology_observatory/wiki/Vouchering).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

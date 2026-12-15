@@ -12,4 +12,7 @@ Use this tutorial when handing specimen information from a collector or collecti
 
 A specimen with local ID `SPEC-04` produced library `LIB-19`. A photograph `PHOTO-04` documents that specimen and a collection holds `COLL-88`, a related exemplar. In the handoff record, list both and make their different relationships explicit. If a later taxonomic review changes the identification, record the earlier determination and the evidence for the change.
 
-Source: [Tvedte et al. (2026), specimen sourcing and vouchering recommendations](https://doi.org/10.1093/genetics/iyag172).
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Record specimen provenance*](https://github.com/molikd/i5k_methodology_observatory/wiki/Record-specimen-provenance).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

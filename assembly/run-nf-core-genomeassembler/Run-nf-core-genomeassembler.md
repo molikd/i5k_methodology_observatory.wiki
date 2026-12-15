@@ -33,3 +33,11 @@ Confirm that the workflow exits successfully and produces its test report. Recor
 4. Review the job status and the published files using the [release output guide](https://nf-co.re/genomeassembler/2.0.1/docs/output). Record the exact FASTA, samplesheet, workflow revision, options, and logs. Compare the QC evidence using [[Assess an arthropod genome assembly|Assess-an-arthropod-genome-assembly]] before selecting an assembly for curation or release.
 
 Credit the [nf-core/genomeassembler project and its version-specific documentation](https://nf-co.re/genomeassembler/2.0.1/) when reporting the workflow.
+
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Run nf-core/genomeassembler*](https://github.com/molikd/i5k_methodology_observatory/wiki/Run-nf-core-genomeassembler).
+- [nf-core/genomeassembler 2.0.1 release documentation](https://nf-co.re/genomeassembler/2.0.1/)
+- [nf-core/genomeassembler 2.0.1 usage](https://nf-co.re/genomeassembler/2.0.1/docs/usage)
+- [nf-core/genomeassembler 2.0.1 parameters](https://nf-co.re/genomeassembler/2.0.1/parameters)
+- [nf-core/genomeassembler 2.0.1 outputs](https://nf-co.re/genomeassembler/2.0.1/docs/output)

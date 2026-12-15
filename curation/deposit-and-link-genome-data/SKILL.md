@@ -19,3 +19,11 @@ Return the release manifest and discrepancies, including what you resolved and w
 - Compare the records with filenames, headers, and the manuscript. Confirm the annotation's sequence IDs and bounds using the intended reference before reporting a match.
 
 See [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172) for access and deposition gaps and [Halfon et al. (2026)](https://doi.org/10.1093/gbe/evag258) for reporting expectations.
+
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Deposit and link arthropod genome data (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/curation/deposit-and-link-genome-data/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Deposit-and-link-arthropod-genome-data)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [FAIR BioHeaders usage guide](https://fhref.org/guide/)

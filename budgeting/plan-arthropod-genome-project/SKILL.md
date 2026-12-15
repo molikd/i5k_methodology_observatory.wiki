@@ -18,4 +18,9 @@ Return a project brief with the intended resource, sample-to-voucher mapping, re
 - Trace tissues and libraries to individuals or pools. A related exemplar can document collection context, while a voucher of the sequenced individual can substantiate its physical identity.
 - Assign owners and dates for sample registration, vouchering, QC, and data release. Include these activities in the budget and track unresolved permissions with the project steward.
 
-[Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172) describes the lifecycle and where reporting and training need improvement.
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Plan an arthropod genome project (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/budgeting/plan-arthropod-genome-project/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Plan-an-arthropod-genome-project)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Genomes on a Tree (GoaT)](https://goat.genomehubs.org/)

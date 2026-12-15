@@ -9,4 +9,7 @@ Return the planned or observed assembly representation, input evidence, workflow
 - [[Run nf-core/genomeassembler|Run-nf-core-genomeassembler]]
 - [[Assess an arthropod genome assembly|Assess-an-arthropod-genome-assembly]]
 
-[Tvedte et al. (2026), project lifecycle standards and recommendations.](https://doi.org/10.1093/genetics/iyag172)
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Assembly*](https://github.com/molikd/i5k_methodology_observatory/wiki/Assembly).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

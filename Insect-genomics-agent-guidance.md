@@ -10,3 +10,10 @@ Use this guidance when assisting with an insect genome project. It also applies 
 6. **Keep publications and files aligned.** Trace claims across sample and sequence records, the assembly, annotations, workflows, and the manuscript. Verify accessions and versions before describing anything as publicly available. Credit specimen collectors, identifiers, curators, analysis contributors, repositories, and source methods as applicable.
 
 For practical steps, use the tutorials on [[Home]]. This guidance draws on [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172), [Halfon et al. (2026)](https://doi.org/10.1093/gbe/evag258), and [FAIR BioHeaders](https://fhref.org/).
+
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Insect genomics agent guidance*](https://github.com/molikd/i5k_methodology_observatory/wiki/Insect-genomics-agent-guidance).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [FAIR BioHeaders specifications and tools](https://fhref.org/)

@@ -25,3 +25,9 @@ Report screening and curation decisions that affect the release, and describe an
 The manuscript says “98% complete” and cites a BUSCO summary for the predicted proteins. Ask the authors to label it as a protein-mode assessment of the annotation, state the lineage and version, and supply assembly-specific evidence for any claim about assembly completeness.
 
 This tutorial adapts the categories and review recommendations of [Halfon et al. (2026), including their supplementary checklist](https://doi.org/10.1093/gbe/evag258), with lifecycle context from [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172).
+
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Write and review a genome report*](https://github.com/molikd/i5k_methodology_observatory/wiki/Write-and-review-a-genome-report).
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

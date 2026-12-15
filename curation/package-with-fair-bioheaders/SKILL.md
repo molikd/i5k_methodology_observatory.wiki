@@ -19,3 +19,13 @@ Return the chosen type, exact schema and tool versions, output paths, and what e
 - Treat conformance, byte verification, relationship checks, and biological assessment as distinct results. An unsupported schema needs a compatible toolkit or explicit resolution with the data provider.
 
 The tutorial applies the [FAIR BioHeaders guide](https://fhref.org/guide/) and the provenance approach in [Wright et al. (2024)](https://doi.org/10.1093/bib/bbae122).
+
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Package genome files with FAIR BioHeaders (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/curation/package-with-fair-bioheaders/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Package-genome-files-with-FAIR-BioHeaders)
+- [Wright et al. (2024). *FAIR Header Reference genome: a TRUSTworthy standard*. Briefings in Bioinformatics 25(3), bbae122.](https://doi.org/10.1093/bib/bbae122)
+- [FAIR BioHeaders specifications and tools](https://fhref.org/)
+- [FAIR BioHeaders FHR schema reference](https://fhref.org/specifications/fhr/)
+- [FAIR BioHeaders usage guide](https://fhref.org/guide/)
+- [FAIR BioHeaders release archives and citation guidance](https://fhref.org/resources/)

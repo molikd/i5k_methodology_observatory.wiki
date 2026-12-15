@@ -14,4 +14,8 @@ Read the [topic guide](Vouchering.md) for context. Return a specimen-to-evidence
 
 - [Record specimen provenance](record-specimen-provenance/SKILL.md)
 
-[Tvedte et al. (2026), project lifecycle standards and recommendations.](https://doi.org/10.1093/genetics/iyag172)
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Vouchering (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/vouchering/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Vouchering)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

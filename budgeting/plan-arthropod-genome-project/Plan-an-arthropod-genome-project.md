@@ -16,4 +16,8 @@ Suppose `SPEC-01` was fully consumed and `MUSEUM-02` is a different individual c
 
 A usable plan traces each intended output back to its sample or pool, records any unresolved permissions or identification questions, and assigns an owner to each open action.
 
-[Source: Tvedte et al. (2026), especially the lifecycle standards and action items in Tables 1–2.](https://doi.org/10.1093/genetics/iyag172)
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Plan an arthropod genome project*](https://github.com/molikd/i5k_methodology_observatory/wiki/Plan-an-arthropod-genome-project).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Genomes on a Tree (GoaT)](https://goat.genomehubs.org/)

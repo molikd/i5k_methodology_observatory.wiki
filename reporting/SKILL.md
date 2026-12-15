@@ -14,4 +14,9 @@ Read the [topic guide](Reporting.md) for context. Return a plan or review that t
 
 - [Write and review a genome report](write-and-review-genome-report/SKILL.md)
 
-[Halfon et al. (2026)](https://doi.org/10.1093/gbe/evag258) and [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172).
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Reporting (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/reporting/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Reporting)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)

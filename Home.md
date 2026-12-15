@@ -24,13 +24,12 @@ Use this wiki to plan, document, check, and publish an insect or other arthropod
 
 Clone the [main repository](https://github.com/molikd/i5k_methodology_observatory) to work with the skills locally. Under `wiki/`, the topic directories contain general guidance and the subdirectories contain task-specific tutorials. Select the directories that your assistant should load, keeping each `SKILL.md` with its guide. Record the main repository commit when citing a version. The wiki tab is published from that same directory.
 
-## Sources
-
-These tutorials apply recommendations from the i5k literature and FAIR BioHeaders. Follow the applicable archive, journal, and project requirements for your dataset.
-
-- Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172. [Article](https://doi.org/10.1093/genetics/iyag172)
-- Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258. [Article](https://doi.org/10.1093/gbe/evag258)
-- Wright et al. (2024). *FAIR Header Reference genome: a TRUSTworthy standard*. Briefings in Bioinformatics 25(3), bbae122. [Article](https://doi.org/10.1093/bib/bbae122)
-- [FAIR BioHeaders specifications, tools, and citation guidance](https://fhref.org/)
-
 The Observatory materials use the [[Mozilla Public License 2.0|License]].
+
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Wiki Home*](https://github.com/molikd/i5k_methodology_observatory/wiki/Home).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [Wright et al. (2024). *FAIR Header Reference genome: a TRUSTworthy standard*. Briefings in Bioinformatics 25(3), bbae122.](https://doi.org/10.1093/bib/bbae122)
+- [FAIR BioHeaders specifications and tools](https://fhref.org/)

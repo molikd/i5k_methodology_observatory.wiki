@@ -21,4 +21,8 @@ Use this tutorial to decide whether evidence supports a stated use or a manuscri
 
 A draft reports 90 Mb placed across 100 Mb of primary assembly. A revised report gives 92 Mb placed but uses 115 Mb as the denominator because it includes alternate sequence. The quoted percentages are 90% and 80%. Reconcile the underlying sequence sets before inferring a change in placement. For a manuscript, state the denominator alongside the percentage.
 
-[Sources: Tvedte et al. (2026), assembly and curation sections](https://doi.org/10.1093/genetics/iyag172) and [Halfon et al. (2026), genome report metrics and review guidance](https://doi.org/10.1093/gbe/evag258).
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Assess an arthropod genome assembly*](https://github.com/molikd/i5k_methodology_observatory/wiki/Assess-an-arthropod-genome-assembly).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)

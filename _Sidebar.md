@@ -16,3 +16,11 @@
 
 - [[Using an assistant in this wiki|Using-an-assistant-in-this-wiki]]
 - [[Working with an assistant on an insect genome project|Working-with-an-assistant-on-an-insect-genome-project]]
+
+<details>
+<summary>Citations</summary>
+
+- Cite this page as [i5k Methodology Observatory, *Wiki sidebar*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/_Sidebar.md).
+- [Observatory wiki Home](https://github.com/molikd/i5k_methodology_observatory/wiki/Home)
+
+</details>

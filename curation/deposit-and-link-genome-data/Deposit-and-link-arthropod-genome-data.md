@@ -14,4 +14,9 @@ Use this tutorial when preparing a release or checking a published accession lis
 
 The manifest lists a synthetic assembly label `ASM-EXAMPLE.2`, and the annotation record identifies `ASM-EXAMPLE.1`. Even if several sequence IDs match, record the annotation as referring to the older release. Ask the depositor to confirm the intended pairing and record the evidence before releasing the manifest.
 
-[Sources: Tvedte et al. (2026), deposition and annotation recommendations](https://doi.org/10.1093/genetics/iyag172), [Halfon et al. (2026), data and metadata in genome reports](https://doi.org/10.1093/gbe/evag258), and [FAIR BioHeaders usage guide](https://fhref.org/guide/).
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Deposit and link arthropod genome data*](https://github.com/molikd/i5k_methodology_observatory/wiki/Deposit-and-link-arthropod-genome-data).
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [FAIR BioHeaders usage guide](https://fhref.org/guide/)

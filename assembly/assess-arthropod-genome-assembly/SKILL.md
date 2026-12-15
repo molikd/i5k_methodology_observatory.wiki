@@ -19,3 +19,10 @@ Return a release-specific evidence table and a short interpretation tied to the 
 - Treat sequence flags as evidence for review. Preserve the screened release and document the rationale for any reclassification or removal.
 
 See [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172) for standardization gaps and [Halfon et al. (2026)](https://doi.org/10.1093/gbe/evag258) for reporting and review.
+
+## Citations
+
+- Cite this skill as [i5k Methodology Observatory, *Assess an arthropod genome assembly (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/assembly/assess-arthropod-genome-assembly/SKILL.md).
+- [Companion wiki guide](https://github.com/molikd/i5k_methodology_observatory/wiki/Assess-an-arthropod-genome-assembly)
+- [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)

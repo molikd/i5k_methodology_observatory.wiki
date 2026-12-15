@@ -45,3 +45,12 @@ cmp toy.fasta toy.stripped.fasta
 A successful comparison establishes byte equality for these two plain files. Schema conformance, file integrity, source assertions, annotation feature validity, and assembly quality are separate checks. If the header or payload changes, regenerate the file-bound header and verify the new output. If required metadata is missing, obtain it from its source before creating a production header.
 
 Record the data accession/version, FH* type and schema citation, toolkit version, output filenames, and validation result. Cite [Wright et al. (2024)](https://doi.org/10.1093/bib/bbae122) and the [relevant specification and tool release](https://fhref.org/resources/). The command sequence follows the [FAIR BioHeaders usage guide](https://fhref.org/guide/); see the [FHR reference](https://fhref.org/specifications/fhr/) for field semantics.
+
+## Citations
+
+- Cite this page as [i5k Methodology Observatory, *Package genome files with FAIR BioHeaders*](https://github.com/molikd/i5k_methodology_observatory/wiki/Package-genome-files-with-FAIR-BioHeaders).
+- [Wright et al. (2024). *FAIR Header Reference genome: a TRUSTworthy standard*. Briefings in Bioinformatics 25(3), bbae122.](https://doi.org/10.1093/bib/bbae122)
+- [FAIR BioHeaders specifications and tools](https://fhref.org/)
+- [FAIR BioHeaders FHR schema reference](https://fhref.org/specifications/fhr/)
+- [FAIR BioHeaders usage guide](https://fhref.org/guide/)
+- [FAIR BioHeaders release archives and citation guidance](https://fhref.org/resources/)
