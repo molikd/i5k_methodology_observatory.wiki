@@ -1,0 +1,21 @@
+---
+name: plan-arthropod-genome-project
+description: Plan an insect or other arthropod reference genome project and document specimen provenance, vouchering, data stewardship, costs, and release responsibilities.
+license: MPL-2.0
+---
+
+# Plan an arthropod genome project
+
+Plan an insect or other arthropod reference genome project and document specimen provenance, vouchering, data stewardship, costs, and release responsibilities.
+
+Read the [complete tutorial](Plan-an-arthropod-genome-project.md) for the steps, a worked example, the checks, and source credit. Confirm the relevant project or resource version and what evidence is available before starting. Use recorded sources for observed values and mark gaps explicitly.
+
+Return a project brief with the intended resource, sample-to-voucher mapping, release responsibilities, and open decisions. Flag identity and access questions for the responsible person.
+
+## Decisions to document
+
+- Establish whether the project needs a new assembly, a new specimen, or a more recent release. Check the taxon and project records first.
+- Trace tissues and libraries to individuals or pools. A related exemplar can document collection context, while a voucher of the sequenced individual can substantiate its physical identity.
+- Assign owners and dates for sample registration, vouchering, QC, and data release. Include these activities in the budget and track unresolved permissions with the project steward.
+
+[Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172) describes the lifecycle and where reporting and training need improvement.
