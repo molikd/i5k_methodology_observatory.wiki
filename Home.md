@@ -6,6 +6,8 @@ Use this wiki to plan, document, check, and publish an insect or other arthropod
 
 - [[Budgeting]]
   - [[Plan an arthropod genome project|Plan-an-arthropod-genome-project]]
+- [[Sampling]]
+  - [[Choose an arthropod sampling strategy|Choose-an-arthropod-sampling-strategy]]
 - [[Vouchering]]
   - [[Record specimen provenance|Record-specimen-provenance]]
 - [[Assembly]]
