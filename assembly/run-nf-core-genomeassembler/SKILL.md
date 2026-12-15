@@ -10,6 +10,10 @@ Read the [tutorial](Run-nf-core-genomeassembler.md) for the pinned release, test
 
 If a run is authorized, start with the test profile, then use a fresh output path for the project run. Return the outputs, versions, QC evidence, and any failed or unrun steps. Use the [assembly assessment skill](../assess-arthropod-genome-assembly/SKILL.md) for release interpretation.
 
+## Check readiness and make the run reproducible
+
+Verify that sample IDs, read types, and intended assembly representation agree, and that workers can read input paths. Treat the pipeline's bundled test as an environment check. Capture the Nextflow and pipeline versions, parameters, definition of compared sample groups, executor and container profile, and output directory. For failed or resumed work, inspect logs and task traces and record changes to parameters or inputs.
+
 ## Citations
 
 - Cite this skill as [i5k Methodology Observatory, *Run nf-core/genomeassembler (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/assembly/run-nf-core-genomeassembler/SKILL.md).
@@ -18,3 +22,4 @@ If a run is authorized, start with the test profile, then use a fresh output pat
 - [nf-core/genomeassembler 2.0.1 usage](https://nf-co.re/genomeassembler/2.0.1/docs/usage)
 - [nf-core/genomeassembler 2.0.1 parameters](https://nf-co.re/genomeassembler/2.0.1/parameters)
 - [nf-core/genomeassembler 2.0.1 outputs](https://nf-co.re/genomeassembler/2.0.1/docs/output)
+- [Nextflow training, managing executions and reports](https://training.nextflow.io/latest/nextflow_run/03_manage_executions/)

@@ -8,6 +8,10 @@ Define the unit of inference before selecting material. Record whether the evide
 
 - [[Choose an arthropod sampling strategy|Choose-an-arthropod-sampling-strategy]]
 
+## Prepare a sampling matrix
+
+Lay out sites or sources as rows and intended collection windows as columns. Mark the number of independent units, known covariates, preservation and voucher route, and any gaps. Note which contrasts repeat across sites or years. Use the matrix to prioritize one change that improves independence or comparability before adding more technical measures.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Sampling*](https://github.com/molikd/i5k_methodology_observatory/wiki/Sampling).

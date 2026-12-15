@@ -1,6 +1,6 @@
 # Instructions for agents working in the i5k wiki
 
-These instructions govern edits to the wiki source under `wiki/` in the main repository. For work on a genome project, also read [Insect genomics agent guidance](Insect-genomics-agent-guidance.md). The corresponding page for people is [Using an assistant in this wiki](Using-an-assistant-in-this-wiki.md).
+These instructions govern edits to the wiki source under `wiki/` in the main repository. For work on a genome project, also read [Arthropod genomics agent guidance](Arthropod-genomics-agent-guidance.md). The corresponding page for people is [Using an assistant in this wiki](Using-an-assistant-in-this-wiki.md).
 
 ## Author and revise methods
 

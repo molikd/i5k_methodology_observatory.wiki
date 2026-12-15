@@ -20,6 +20,10 @@ Return the chosen type, exact schema and tool versions, output paths, and what e
 
 The tutorial applies the [FAIR BioHeaders guide](https://fhref.org/guide/) and the provenance approach in [Wright et al. (2024)](https://doi.org/10.1093/bib/bbae122).
 
+## Separate five checks in the handoff
+
+Record whether the header parsed, validated against the cited schema, matched its own file bytes, linked to a verified parent, and passed any independent content checks. A valid header alone does not validate GFF3 features, taxonomic assignment, or assembly quality. Do not rewrite a valid older schema reference merely to match the current release. Capture an unsupported tool, schema, or representation as an actionable compatibility issue.
+
 ## Citations
 
 - Cite this skill as [i5k Methodology Observatory, *Package genome files with FAIR BioHeaders (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/curation/package-with-fair-bioheaders/SKILL.md).

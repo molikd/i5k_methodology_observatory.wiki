@@ -21,8 +21,14 @@ Use this tutorial to decide whether evidence supports a stated use or a manuscri
 
 A draft reports 90 Mb placed across 100 Mb of primary assembly. A revised report gives 92 Mb placed but uses 115 Mb as the denominator because it includes alternate sequence. The quoted percentages are 90% and 80%. Reconcile the underlying sequence sets before inferring a change in placement. For a manuscript, state the denominator alongside the percentage.
 
+## Reconcile orthogonal checks
+
+A reference can have high conserved gene recovery and still show problems with base accuracy or multi-copy sequence. Document the sequence set and read evidence behind each result. For a comparison of primary and combined haplotype sets, use matched metrics or explicitly distinguish the groups. Consult [[Assess completeness with BUSCO|Assess-completeness-with-BUSCO]] for marker interpretation and Merqury for the logic of read-based k-mer assessments.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Assess an arthropod genome assembly*](https://github.com/molikd/i5k_methodology_observatory/wiki/Assess-an-arthropod-genome-assembly).
 - [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
 - [Halfon et al. (2026). *How to Write (and Review) a Genome Report*. Genome Biology and Evolution 18(10), evag258.](https://doi.org/10.1093/gbe/evag258)
+- [BUSCO user guide](https://busco.ezlab.org/busco_userguide.html)
+- [Rhie et al. (2020), Merqury](https://doi.org/10.1186/s13059-020-02134-9)

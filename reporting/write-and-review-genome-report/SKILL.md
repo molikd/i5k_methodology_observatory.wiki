@@ -1,12 +1,12 @@
 ---
 name: write-and-review-genome-report
-description: Draft or review an insect or other arthropod genome report from source records, methods, quality evidence, and repository accessions.
+description: Draft or review an arthropod genome report from source records, methods, quality evidence, and repository accessions.
 license: MPL-2.0
 ---
 
 # Write and review a genome report
 
-Draft or review an insect or other arthropod genome report from source records, methods, quality evidence, and repository accessions.
+Draft or review an arthropod genome report from source records, methods, quality evidence, and repository accessions.
 
 Read the [complete tutorial](Write-and-review-a-genome-report.md) for the steps, a worked example, the checks, and source credit. Confirm the relevant project or resource version and what evidence is available before starting. Use recorded sources for observed values and mark gaps explicitly.
 
@@ -17,6 +17,10 @@ Return a draft with evidence links or a review that identifies location, claim, 
 - Map each claim to the relevant metadata, methods, metrics, or deposited data. Record the genome release and use the venue's current instructions.
 - Compare evidence across the manuscript, supplements, and archive records. Preserve distinctions such as genome-mode completeness and protein-mode annotation completeness.
 - For review, make each concern actionable by identifying the claim, the evidence available, and the missing information or requested correction.
+
+## Convert an inconsistency into a review item
+
+For each issue, report the manuscript location, the cited release or figure, the conflicting evidence, and a concrete question or correction. Distinguish a missing method detail from a release/version mismatch and from a claim that the evidence cannot establish. Include a short check for artifact accessibility and the exact version of the software or database used.
 
 ## Citations
 

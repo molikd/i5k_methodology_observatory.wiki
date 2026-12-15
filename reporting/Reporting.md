@@ -8,6 +8,10 @@ Return a plan or review that traces claims to evidence and identifies missing in
 
 - [[Write and review a genome report|Write-and-review-a-genome-report]]
 
+## Plan a review handoff
+
+Ask the project team to provide the authoritative versions of its sample register, QC notes, and data release manifest. Assign one person to reconcile the reported metrics and another to check that the files, dates, and released records support the manuscript. Clarify whether an item is a journal requirement, a community recommendation, or a choice of the project.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Reporting*](https://github.com/molikd/i5k_methodology_observatory/wiki/Reporting).

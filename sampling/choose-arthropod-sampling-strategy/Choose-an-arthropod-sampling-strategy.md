@@ -32,6 +32,10 @@ A project has a pinned specimen from 1984 with an imprecise label, an undocument
 
 Finish with a sampling plan that names the source, independent units, proposed replication, metadata and voucher links, material and permission constraints, fallback deliverable, and claims you can defend. Record any plan to close the gaps and the person responsible for that decision.
 
+## Decide what to prioritize when coverage is incomplete
+
+For a seasonal question, comparable visits to multiple sites can be more informative than more specimens from a single convenient event. For a species reference, a documented individual with adequate material and strong voucher evidence may be more valuable than a larger unlabeled pool. Keep a parallel record of gaps that cannot be repaired retrospectively, such as temperature at a collection event or the original community context of a captive line.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Choose an arthropod sampling strategy*](https://github.com/molikd/i5k_methodology_observatory/wiki/Choose-an-arthropod-sampling-strategy).

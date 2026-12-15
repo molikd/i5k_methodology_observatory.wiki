@@ -12,7 +12,12 @@ Use this tutorial when handing specimen information from a collector or collecti
 
 A specimen with local ID `SPEC-04` produced library `LIB-19`. A photograph `PHOTO-04` documents that specimen and a collection holds `COLL-88`, a related exemplar. In the handoff record, list both and make their different relationships explicit. If a later taxonomic review changes the identification, record the earlier determination and the evidence for the change.
 
+## Specimen handoff checklist
+
+Before submission, have the receiving team follow one library through its sample record and check the previously recorded identification, collection date, and voucher link. For a pool, verify that the manifest records the known members or explicitly records missing membership. An Event ID can be shared across multiple organisms, while an occurrence or material identifier distinguishes the associated records.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Record specimen provenance*](https://github.com/molikd/i5k_methodology_observatory/wiki/Record-specimen-provenance).
 - [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
+- [TDWG Darwin Core list of terms](https://dwc.tdwg.org/list/2025-06-12.html)

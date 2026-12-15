@@ -6,7 +6,7 @@ For example, ask: “Use the assembly assessment tutorial to review these existi
 
 Submit tutorial changes as a pull request to the main repository. When asking an assistant to update a tutorial, provide a reproducible example, a source, and an expected result. A useful edit identifies applicable versions, explains how to interpret outcomes, and keeps the tutorial and its skill pointing to the same procedure. The [[AGENTS page|AGENTS]] describes the editing conventions.
 
-The assistant should say what it checked and which conclusions need your review. For guidance on giving it project context, see [[Working with an assistant on an insect genome project|Working-with-an-assistant-on-an-insect-genome-project]].
+The assistant should say what it checked and which conclusions need your review. For guidance on giving it project context, see [[Working with an assistant on an arthropod genome project|Working-with-an-assistant-on-an-arthropod-genome-project]].
 
 ## Citations
 

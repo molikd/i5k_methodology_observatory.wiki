@@ -46,6 +46,10 @@ A successful comparison establishes byte equality for these two plain files. Sch
 
 Record the data accession/version, FH* type and schema citation, toolkit version, output filenames, and validation result. Cite [Wright et al. (2024)](https://doi.org/10.1093/bib/bbae122) and the [relevant specification and tool release](https://fhref.org/resources/). The command sequence follows the [FAIR BioHeaders usage guide](https://fhref.org/guide/); see the [FHR reference](https://fhref.org/specifications/fhr/) for field semantics.
 
+## Review a changed release
+
+When the sequence or embedded metadata changes, identify the new file version and generate the header and checksum from supported tooling. Verify the new artifact against its cited schema. If a downstream program needs a stripped copy, preserve the metadata-bearing file and record the relationship to the working copy. For annotation, also verify feature coordinates and reported parent sequence identities with separate checks.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Package genome files with FAIR BioHeaders*](https://github.com/molikd/i5k_methodology_observatory/wiki/Package-genome-files-with-FAIR-BioHeaders).

@@ -1,6 +1,6 @@
 ---
 name: sampling
-description: Guide sampling decisions for insect and other arthropod genomics using longitudinal wild populations, documented colony lines, or museum and biorepository specimens.
+description: Guide sampling decisions for arthropod genomics using longitudinal wild populations, documented colony lines, or museum and biorepository specimens.
 license: MPL-2.0
 ---
 
@@ -13,6 +13,10 @@ For population inference, prioritize independent sampling across comparable time
 ## Specific skills
 
 - [Choose an arthropod sampling strategy](choose-arthropod-sampling-strategy/SKILL.md)
+
+## Check whether sampling and analysis answer the same question
+
+Write the comparison in terms of independent units. Identify what varies together: site, year, season, genotype, rearing conditions, and processing batch. Distinguish a missing observation from a negative observation. If each group corresponds to a different site or year, flag the aliasing and propose a comparable repeat or a descriptive baseline.
 
 ## Citations
 

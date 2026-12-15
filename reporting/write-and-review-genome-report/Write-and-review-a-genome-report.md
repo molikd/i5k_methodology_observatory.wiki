@@ -26,6 +26,10 @@ The manuscript says “98% complete” and cites a BUSCO summary for the predict
 
 This tutorial adapts the categories and review recommendations of [Halfon et al. (2026), including their supplementary checklist](https://doi.org/10.1093/gbe/evag258), with lifecycle context from [Tvedte et al. (2026)](https://doi.org/10.1093/genetics/iyag172).
 
+## Example review record
+
+A data availability sentence links to assembly version 2, but the GFF3 files and quoted metrics describe version 1. Record both identifiers and ask the authors to confirm which assembly is the report's subject, then align the manuscript, annotation coordinates, and metric evidence. Treat the discrepancy as unresolved until the linked files and manuscript agree.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Write and review a genome report*](https://github.com/molikd/i5k_methodology_observatory/wiki/Write-and-review-a-genome-report).

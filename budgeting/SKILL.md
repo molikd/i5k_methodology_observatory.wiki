@@ -14,6 +14,12 @@ Read the [topic guide](Budgeting.md) for context. Return a cost and responsibili
 
 - [Plan an arthropod genome project](plan-arthropod-genome-project/SKILL.md)
 
+## Build a costed decision record
+
+Group one-time costs (field logistics, initial reference generation, workflow setup) separately from per-specimen, per-library, and recurring costs (staff analysis, storage and refreshes). For each line record units, quantity, unit cost, who supplied the estimate, and which milestone it funds. Include data transfer, retained copies, and analyst time in the estimate rather than treating sequencing as the entire budget.
+
+Make a base case and a constrained case. Identify which deliverables survive a failed batch or additional collection trip and what scope or schedule would change. Avoid presenting a provisional price as a vendor quote.
+
 ## Citations
 
 - Cite this skill as [i5k Methodology Observatory, *Budgeting (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/budgeting/SKILL.md).

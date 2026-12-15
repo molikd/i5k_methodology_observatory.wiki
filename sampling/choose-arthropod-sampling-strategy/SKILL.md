@@ -14,6 +14,10 @@ Read the [tutorial](Choose-an-arthropod-sampling-strategy.md) and establish what
 
 Return the intended claim, independent sampling units, metadata to capture, and the limits or fallback for each source. Flag unresolved identification, restrictions on sampling, and decisions that require the collection steward or research team.
 
+## Record the limits of the comparison
+
+Before recommending more data, show the user the comparison that the observations actually support. A second aliquot increases technical replication, while another unrelated individual in a comparable event increases the number of biological units. Inventory archive alternatives alongside new collections and distinguish a matched historical comparator from a specimen with unknown locality or season.
+
 ## Citations
 
 - Cite this skill as [i5k Methodology Observatory, *Choose an arthropod sampling strategy (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/sampling/choose-arthropod-sampling-strategy/SKILL.md).

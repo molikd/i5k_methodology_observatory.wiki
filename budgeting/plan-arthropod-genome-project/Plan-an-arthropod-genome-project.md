@@ -16,8 +16,13 @@ Suppose `SPEC-01` was fully consumed and `MUSEUM-02` is a different individual c
 
 A usable plan traces each intended output back to its sample or pool, records any unresolved permissions or identification questions, and assigns an owner to each open action.
 
+## Stage-gate example
+
+For a new reference, use a pilot to establish whether material and read evidence support the proposed assembly. Review sample IDs, voucher relationship, data retention and anticipated assembly representation before committing remaining material. When a pilot cannot support chromosome-scale work, document an alternative scope, such as a draft with limited intended use, and who will approve it.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Plan an arthropod genome project*](https://github.com/molikd/i5k_methodology_observatory/wiki/Plan-an-arthropod-genome-project).
 - [Tvedte et al. (2026). *Toward standardization in arthropod and biodiversity genome projects*. Genetics 234(1), iyag172.](https://doi.org/10.1093/genetics/iyag172)
 - [Genomes on a Tree (GoaT)](https://goat.genomehubs.org/)
+- [Earth BioGenome Project sample collection guidance](https://doi.org/10.1093/gigascience/giaf041)

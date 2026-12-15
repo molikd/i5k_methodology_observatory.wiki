@@ -14,6 +14,10 @@ Read the [topic guide](Reporting.md) for context. Return a plan or review that t
 
 - [Write and review a genome report](write-and-review-genome-report/SKILL.md)
 
+## Make an evidence map for the handoff
+
+Use one row per claim with manuscript location, quoted quantity or assertion, release and source record, reviewer check, and remaining decision. Scope a review to what was actually inspected. Verify that the public availability claims still hold at the publication stage.
+
 ## Citations
 
 - Cite this skill as [i5k Methodology Observatory, *Reporting (Agent Skill)*](https://github.com/molikd/i5k_methodology_observatory/blob/main/wiki/reporting/SKILL.md).

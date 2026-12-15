@@ -20,7 +20,7 @@ Confirm that the workflow exits successfully and produces its test report. Recor
 
    ```csv
    sample,hifireads
-   DemoInsect,/path/to/DemoInsect.hifi.fastq.gz
+   DemoArthropod,/path/to/DemoArthropod.hifi.fastq.gz
    ```
 
    Use the documented `ontreads` column for an ONT dataset. Confirm these files are readable on the actual compute workers.
@@ -34,6 +34,10 @@ Confirm that the workflow exits successfully and produces its test report. Recor
 
 Credit the [nf-core/genomeassembler project and its version-specific documentation](https://nf-co.re/genomeassembler/2.0.1/) when reporting the workflow.
 
+## Document the run environment
+
+Use a versioned samplesheet and an explicit parameters file for settings you need to reproduce. When appropriate, save an execution report and trace with Nextflow's `-with-report` and `-with-trace` flags. Keep worker paths and private configuration values out of public examples. The same pinned release can be run against different data or with different overrides; preserve the actual values used.
+
 ## Citations
 
 - Cite this page as [i5k Methodology Observatory, *Run nf-core/genomeassembler*](https://github.com/molikd/i5k_methodology_observatory/wiki/Run-nf-core-genomeassembler).
@@ -41,3 +45,4 @@ Credit the [nf-core/genomeassembler project and its version-specific documentati
 - [nf-core/genomeassembler 2.0.1 usage](https://nf-co.re/genomeassembler/2.0.1/docs/usage)
 - [nf-core/genomeassembler 2.0.1 parameters](https://nf-co.re/genomeassembler/2.0.1/parameters)
 - [nf-core/genomeassembler 2.0.1 outputs](https://nf-co.re/genomeassembler/2.0.1/docs/output)
+- [Nextflow training, managing executions and reports](https://training.nextflow.io/latest/nextflow_run/03_manage_executions/)
